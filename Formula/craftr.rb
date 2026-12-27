@@ -1,9 +1,10 @@
 class Craftr < Formula
-  desc "Take tasks from Craftr and build them with your own coding agent"
+  desc "Work on GitHub issues with your own coding agent"
   homepage "https://craftr.one"
-  url "https://raw.githubusercontent.com/craftr-one/homebrew-tap/v0.1.0/packages/craftr-0.1.0.tar.gz"
-  sha256 "1d1875ebb182e7a85d7dcbbe0ce02500d43bcfbb33e391da61b105e88e4ff713"
+  url "https://raw.githubusercontent.com/craftr-one/homebrew-tap/v0.2.0/packages/craftr-0.2.0.tar.gz"
+  sha256 "42a71a50d32f76abc4a4c2b76a380f8e9d09b774ad9dea55f21d83989548f948"
 
+  depends_on "gh"
   depends_on "node"
 
   def install
@@ -18,6 +19,8 @@ class Craftr < Formula
     <<~TEXT
       Connect this computer to your account:
         craftr plug
+      Log in to GitHub, for forks and pull requests:
+        gh auth login
       After an update, restart the daemon if it is running:
         craftr stop && craftr start
     TEXT
