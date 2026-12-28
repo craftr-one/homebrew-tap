@@ -1,8 +1,8 @@
 class Craftr < Formula
   desc "Work on GitHub issues with your own coding agent"
   homepage "https://craftr.one"
-  url "https://raw.githubusercontent.com/craftr-one/homebrew-tap/v0.5.0/packages/craftr-0.5.0.tar.gz"
-  sha256 "5c8e29861d3bd55dcd70cfde427770591d012e7a832144db813f6683a3b17288"
+  url "https://raw.githubusercontent.com/craftr-one/homebrew-tap/v0.6.0/packages/craftr-0.6.0.tar.gz"
+  sha256 "297407d18c4f37d9da982b1ddf288b020f4a33ced1107b81315ad2aaa5f4c9ad"
 
   depends_on "gh"
   depends_on "node"
